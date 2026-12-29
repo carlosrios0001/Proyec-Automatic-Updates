@@ -1,15 +1,23 @@
 {
   "canal": "prueba",
   "detalle_url": "",
-  "firma": "qf6+QcXxUFR96l6msprU9x+szwaAS5J5OBsKkxhoiDtrx+s1Ytt8YbZkb3YwGAIY9+UdjzsfkwDuLuPcKLoXCQ==",
+  "firma": "jj9eV4kqT8iqBHngQQbvpZwAPpreycK8CEzochaiEnOLD6S9ITL0ojraJR/fiFrO1IdXdh40oAejIMg/lhC3CA==",
   "firma_algoritmo": "ed25519",
   "firma_key_id": "pa-release-2026-09",
-  "novedades": [],
-  "paquete_url": "https://github.com/carlosrios0001/Proyec-Automatic-Updates/releases/download/v14.12.6-qa1/PA_Update_14.12.6.zip",
+  "novedades": [
+    "Cada horario programado es una ejecución nueva: los registros completados antes ya no se omiten.",
+    "Una tarea suspendida sigue suspendida al guardar, reparar o cambiar su horario.",
+    "PA avisa de nuevas versiones mientras está abierta y permite aplazar, actualizar al cerrar o volver a la versión anterior.",
+    "Las ejecuciones programadas pueden reintentarse si fallan, sin repetir los correos ya confirmados.",
+    "Explica mejor los problemas de Power BI: perfil ocupado, sesión caducada, sin conexión o reporte no disponible."
+  ],
+  "paquete_url": "https://github.com/carlosrios0001/Proyec-Automatic-Updates/releases/download/v14.15.0-qa/PA_Update_14.15.0.zip",
   "producto": "proyec-automatic",
-  "publicada": "2026-09-23",
+  "publicada": "2026-12-29",
   "schema": 2,
-  "sha256": "5C2088BC6832225DE8D9985A85E4D4B932C63EA2A86A0A2566115230B7931396",
-  "titulo": "Proyec Automatic 14.12.0 · Rev 6 · QA piloto",
-  "version": "14.12.6"
+  "sha256": "08AE7E65BB4F7B5989EF04C9A1ACDBFEC52FBBF3F0614E288F72B9E3F356728B",
+  "tamano_bytes": 586350490,
+  "tipo_paquete": "ejecutable",
+  "titulo": "Actualización 14.15.0",
+  "version": "14.15.0"
 }
