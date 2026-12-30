@@ -1,23 +1,22 @@
 {
   "canal": "prueba",
   "detalle_url": "",
-  "firma": "1B83nrA3uLlhu0CiTXXGdVSvSz5PjFtE3T454uiSipG3oCctujQDxFyQNEsI9RqM58Bo7DoLxCTs4x6Akx2gDg==",
+  "firma": "GVTafsy+mTItTkd9cuRs2zg+vSHPjstj5wI0oLd/X8ZOuNLXznw6cMTfM3BKFbzQs2L/UDwQful8OvESn/s+CQ==",
   "firma_algoritmo": "ed25519",
   "firma_key_id": "pa-release-2026-09",
   "novedades": [
-    "Horarios perdidos: si el equipo estaba apagado, en pausa o sin Internet, PA recupera el reporte con su fecha y hora originales. El límite se elige en cada proyecto.",
-    "Avisos más claros: «No se inició» si un horario no se ejecutó y «con retraso» si el reporte salió tarde.",
-    "Calendario laboral con festivos, vacaciones y suspensiones temporales.",
-    "Power BI: corregida la selección de meses y años. Si PA no puede confirmar el período, se detiene sin exportar ni enviar.",
-    "Si hay varios reportes atrasados, los que no caben a la vez esperan su turno."
+    "Tus respaldos y los Excel que guardas sin elegir carpeta quedan en la carpeta de datos, fuera del programa.",
+    "Antes de actualizar, volver atrás o desinstalar, PA copia y comprueba los que quedaron dentro del programa. Si no puede, se detiene y explica cómo recuperarlos.",
+    "Barra de progreso con porcentaje al descargar, comprobar e instalar una actualización.",
+    "Botones de los avisos en español."
   ],
-  "paquete_url": "https://github.com/carlosrios0001/Proyec-Automatic-Updates/releases/download/v14.16.0-qa/PA_Update_14.16.0.zip",
+  "paquete_url": "https://github.com/carlosrios0001/Proyec-Automatic-Updates/releases/download/v14.16.1-qa/PA_Update_14.16.1.zip",
   "producto": "proyec-automatic",
   "publicada": "2026-12-30",
   "schema": 2,
-  "sha256": "E01FEC2388FB4375DB2395F5F4879269B47D7094F2B41645D74BAC1BF23B4B0A",
-  "tamano_bytes": 670573993,
+  "sha256": "9DB6BA65C560BFD563FB28CD541DE2EC019471ECC42ECF5AE1048F80C09FD511",
+  "tamano_bytes": 670623859,
   "tipo_paquete": "ejecutable",
-  "titulo": "Actualización 14.16.0",
-  "version": "14.16.0"
+  "titulo": "Actualización 14.16.1",
+  "version": "14.16.1"
 }
