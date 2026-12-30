@@ -1,23 +1,23 @@
 {
   "canal": "prueba",
   "detalle_url": "",
-  "firma": "jj9eV4kqT8iqBHngQQbvpZwAPpreycK8CEzochaiEnOLD6S9ITL0ojraJR/fiFrO1IdXdh40oAejIMg/lhC3CA==",
+  "firma": "1B83nrA3uLlhu0CiTXXGdVSvSz5PjFtE3T454uiSipG3oCctujQDxFyQNEsI9RqM58Bo7DoLxCTs4x6Akx2gDg==",
   "firma_algoritmo": "ed25519",
   "firma_key_id": "pa-release-2026-09",
   "novedades": [
-    "Cada horario programado es una ejecución nueva: los registros completados antes ya no se omiten.",
-    "Una tarea suspendida sigue suspendida al guardar, reparar o cambiar su horario.",
-    "PA avisa de nuevas versiones mientras está abierta y permite aplazar, actualizar al cerrar o volver a la versión anterior.",
-    "Las ejecuciones programadas pueden reintentarse si fallan, sin repetir los correos ya confirmados.",
-    "Explica mejor los problemas de Power BI: perfil ocupado, sesión caducada, sin conexión o reporte no disponible."
+    "Horarios perdidos: si el equipo estaba apagado, en pausa o sin Internet, PA recupera el reporte con su fecha y hora originales. El límite se elige en cada proyecto.",
+    "Avisos más claros: «No se inició» si un horario no se ejecutó y «con retraso» si el reporte salió tarde.",
+    "Calendario laboral con festivos, vacaciones y suspensiones temporales.",
+    "Power BI: corregida la selección de meses y años. Si PA no puede confirmar el período, se detiene sin exportar ni enviar.",
+    "Si hay varios reportes atrasados, los que no caben a la vez esperan su turno."
   ],
-  "paquete_url": "https://github.com/carlosrios0001/Proyec-Automatic-Updates/releases/download/v14.15.0-qa/PA_Update_14.15.0.zip",
+  "paquete_url": "https://github.com/carlosrios0001/Proyec-Automatic-Updates/releases/download/v14.16.0-qa/PA_Update_14.16.0.zip",
   "producto": "proyec-automatic",
-  "publicada": "2026-12-29",
+  "publicada": "2026-12-30",
   "schema": 2,
-  "sha256": "08AE7E65BB4F7B5989EF04C9A1ACDBFEC52FBBF3F0614E288F72B9E3F356728B",
-  "tamano_bytes": 586350490,
+  "sha256": "E01FEC2388FB4375DB2395F5F4879269B47D7094F2B41645D74BAC1BF23B4B0A",
+  "tamano_bytes": 670573993,
   "tipo_paquete": "ejecutable",
-  "titulo": "Actualización 14.15.0",
-  "version": "14.15.0"
+  "titulo": "Actualización 14.16.0",
+  "version": "14.16.0"
 }
